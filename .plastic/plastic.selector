@@ -1,0 +1,4 @@
+repository "My project/Tanks@13469930920236@cloud"
+  path "/"
+    br "/main"
+    co "/main"
